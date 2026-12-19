@@ -124,10 +124,12 @@ field = [[0 for _ in range(Ncols)] for _ in range(Nrows)]
 for location in locations:
   loc_xy = divmod(location, Ncols)
   field[loc_xy[0]][loc_xy[1]] = 9; 
-  
+
   # find neighbors
   nn = find_neighbors(loc_xy[0], loc_xy[1])
 
   for neighbors in nn:
     if field[neighbors[0]][neighbors[1]] != 9:
       field[neighbors[0]][neighbors[1]] += 1
+
+tk.mainloop()
