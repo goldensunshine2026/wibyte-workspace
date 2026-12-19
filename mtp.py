@@ -66,9 +66,9 @@ print("========== GROCERY SHOP ==========")
 
 print("\nAvailable Groceries:")
 
-for item, price in products.items():
+for number, (item, price) in enumerate(products.items(), start=1):
 
-    print(item, "- Rs.", price)
+    print(number, ".", item, "- Rs.", price)
 
 
 # Take user input and handle errors
